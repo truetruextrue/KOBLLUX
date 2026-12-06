@@ -1,0 +1,17 @@
+{
+  "release": "Δ7.003",
+  "artifact": "Hypervisor-Delta7-AssetVault.html",
+  "sha256": "259a8f769b56e0ce6db8712d750e090df865b113cc18920700d87c34b8f5997c",
+  "components": [
+    "ED",
+    "ZPR V18",
+    "Chat Dual",
+    "Workshow",
+    "Vault local"
+  ],
+  "syncDrive": false,
+  "externalAI": false,
+  "mode": "contexto local",
+  "privacy": "sem conversa ou referências privadas no artefato"
+}
+
