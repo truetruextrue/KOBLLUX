@@ -661,7 +661,7 @@ body.d7-fs .stage { overflow: visible; z-index: 9998; }
 
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Δ7.007 DevOS × ZPR · HYPERVISOR Δ7 · HORUS SÜMBÜS · SÜMBÜS FUSION · ΔUAL 3.0 · KOBLLUX_VIVO ∆³</title>
+<title>Δ7.009 DevOS × ZPR · HYPERVISOR Δ7 · HORUS SÜMBÜS · SÜMBÜS FUSION · ΔUAL 3.0 · KOBLLUX_VIVO ∆³</title>
 
 <!-- PWA -->
 
@@ -1874,6 +1874,14 @@ html body{align-items:stretch;min-height:0;height:100dvh;padding:0 !important;ga
 #kb-workshow-trilha b{display:block;font:11px var(--kb-mo);color:var(--kb-c2);}
 #kb-workshow-trilha span{font-size:12px;}
 @media(prefers-reduced-motion:reduce){#main-orb *{animation:none !important;}}
+</style><style data-rota="KB-ACTIONS" data-kblx-arquetipo="ATLAS">
+#kb-actions-privado{position:fixed;inset:0;margin:auto;width:min(92vw,620px);max-height:85dvh;overflow:auto;border:1px solid var(--kb-ln);padding:18px;border-radius:16px;background:var(--kblx-superficie);color:var(--kb-fg)}
+#kb-actions-privado::backdrop{background:color-mix(in srgb,var(--kb-bg) 76%,transparent)}
+#kb-actions-privado h2{color:var(--kb-arch-atlas);margin-bottom:10px}
+#kb-actions-privado p{margin:10px 0}
+#kb-actions-privado nav{display:grid;gap:8px;margin:12px 0}
+#kb-actions-privado :is(a,button){display:inline-block;text-align:left;padding:10px 12px;color:var(--kb-c2);background:var(--kb-bg);border:1px solid var(--kb-ln);border-radius:9px}
+#kb-actions-privado :is(a,button):focus-visible{outline:2px solid var(--kb-c2);outline-offset:2px}
 </style></head>
 <body>
 
@@ -3501,7 +3509,7 @@ window.particlesJS.load = function(tag_id, path_config_json, callback){
 <div class="kb-chat-acoes" style="flex-wrap:wrap;"><button type="button" id="kb-api-enviar" disabled>Enviar à API OpenAI</button><label><input id="kb-api-trechos" type="checkbox"> Incluir até 3 trechos selecionados</label></div>
 <input id="kb-api-modo" type="hidden" value="local">
 
-<div id="kb-chat-contexto"></div>
+<div class="kb-chat-acoes"><button type="button" id="kb-actions-privado-abrir" aria-haspopup="dialog" aria-controls="kb-actions-privado">Abrir Actions privado ↗</button></div><div id="kb-chat-contexto"></div>
   <textarea id="promptInput" rows="2" placeholder="Pergunte ao KOBLLUX ou cole texto…" aria-label="Mensagem para o KOBLLUX" maxlength="8000"></textarea>
   <div class="kb-chat-acoes"><button id="kb-chat-anexar" type="button" aria-label="Anexar arquivos">＋</button><button id="kb-chat-editor" type="button">Incluir editor</button><button id="kb-chat-enviar" type="submit">↑ <span>Enviar</span></button></div>
   <p id="kb-chat-aviso" role="status">O envio comum é local. Use Enviar à API OpenAI para uma chamada explícita.</p>
@@ -18675,7 +18683,7 @@ window.onload = () => {
 
   setTimeout(() => {
     document.getElementById('loader').style.display = 'none';
-    logToUI('SÜMBÜS FUSION · EDIÇÃO LOCAL Δ7.007', 'info');
+    logToUI('SÜMBÜS FUSION · EDIÇÃO LOCAL Δ7.009', 'info');
     initMetaluxPanel();
     logToUI('ED → ORB ZPR → VAULT → LOG. Rede, IA e commit desligados nesta edição.', 'fusion');
     if (G) loadRepo();
@@ -19653,4 +19661,20 @@ const K = [
 
 
 
+<dialog id="kb-actions-privado" aria-labelledby="kb-actions-privado-titulo" data-rota="KB-ACTIONS" data-kblx-arquetipo="ATLAS">
+ <h2 id="kb-actions-privado-titulo">Hypervision · Actions privado</h2>
+ <p>O Hypervision abre o GitHub em outra aba. Entre com sua conta autorizada; a execução e as chaves ficam no repositório privado.</p>
+ <nav aria-label="Workflows privados">
+  <a href="https://github.com/truetruextrue/VERDADE-INTEGRAR-/actions/workflows/hypervision-matriz-modelos.yml" target="_blank" rel="noopener noreferrer">Matriz · OpenRouter e Gemini ↗</a>
+  <a href="https://github.com/truetruextrue/VERDADE-INTEGRAR-/actions/workflows/hypervision-integracoes-privadas.yml" target="_blank" rel="noopener noreferrer">OpenAI, Drive, CADIAL e Pages ↗</a>
+  <a href="https://github.com/truetruextrue/VERDADE-INTEGRAR-/settings/variables/actions" target="_blank" rel="noopener noreferrer">Editar perfis e modelos ↗</a>
+ </nav>
+ <p>Na matriz, configure os modelos em <code>KBLX_MATRIX_PROFILES</code>. No GitHub, escolha <strong>Run workflow</strong>, selecione <code>serial</code> ou <code>parallel</code> e autorize o teste. O teste usa uma frase fixa e não lê o diretório do aparelho.</p>
+ <form method="dialog"><button type="submit" autofocus>Fechar</button></form>
+</dialog>
+<script>
+document.getElementById('kb-actions-privado-abrir').addEventListener('click',()=>{
+ const p=document.getElementById('kb-actions-privado');if(!p.open)p.showModal();
+});
+</script>
 </body></html>
